@@ -1,0 +1,42 @@
+[functions]
+  directory = "netlify/functions"
+
+[[redirects]]
+  from = "/"
+  to = "/templates/home.html"
+  status = 200
+
+[[redirects]]
+  from = "/success"
+  to = "/templates/success.html"
+  status = 200
+
+[[redirects]]
+  from = "/success/"
+  to = "/templates/success.html"
+  status = 200
+
+[[redirects]]
+  from = "/cancelled"
+  to = "/templates/cancelled.html"
+  status = 200
+
+[[redirects]]
+  from = "/cancelled/"
+  to = "/templates/cancelled.html"
+  status = 200
+
+[[redirects]]
+  from = "/config/"
+  to = "/.netlify/functions/config"
+  status = 200
+
+[[redirects]]
+  from = "/create-checkout-session/"
+  to = "/.netlify/functions/create-checkout-session"
+  status = 200
+
+[[redirects]]
+  from = "/*"
+  to = "/templates/404.html"
+  status = 404
